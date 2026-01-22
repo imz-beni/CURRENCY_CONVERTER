@@ -10,7 +10,7 @@ const exchangeRates = {
   RUB: 74.36,
   GBP: 0.75
 };
-
+while (true) {
 console.log("What do you want to do?");
 console.log("1. Convert Currencies");
 console.log("2. Exit program");
@@ -39,6 +39,9 @@ if (choice === "1") {
   }
 } else if (choice === "2") {
   console.log("Exiting program. Goodbye!");
+  break;
 } else {
+  
   console.log("Invalid choice. Please restart and select 1 or 2.");
+}
 }
